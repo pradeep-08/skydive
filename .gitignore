@@ -1,0 +1,12 @@
+# Private or machine-specific: never publish
+workspace/
+config.json
+
+# Rebuilt by the installer or Python
+.venv/
+__pycache__/
+*.pyc
+
+# Local copies
+backup-*/
+*.zip

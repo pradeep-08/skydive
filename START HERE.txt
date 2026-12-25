@@ -1,0 +1,34 @@
+FREEFALL HELPER - START HERE
+
+You type or say what you want, and Claude does it on your PC.
+
+YOU NEED
+- Windows 10 or 11, and internet
+- Your own Claude account with a paid plan. Do not borrow someone else's login.
+
+INSTALL
+1. Right-click the zip file and choose "Extract All". Put the folder somewhere
+   you will keep it, for example Documents.
+2. Open the folder and double-click "Install Freefall Helper".
+   If Windows shows a warning, continue only if you trust the person who sent you this.
+3. The tutorial opens by itself. It helps you install Claude Code, sign in to your
+   own Claude account, and run your first task.
+
+EVERY DAY
+- Double-click "Freefall Helper" in the folder. For a desktop icon: right-click it,
+  then "Send to" and "Desktop (create shortcut)". On Windows 11, choose
+  "Show more options" first.
+- Click "Control computer" in the bar, type a task and press Enter.
+- Ctrl+Space to speak. Esc twice to stop.
+- To see the tutorial again, double-click "Tutorial" in the folder.
+
+GOOD TO KNOW
+- While a task runs, pictures of your main screen are sent to Claude (Anthropic).
+  Close private windows first.
+- It uses your own Claude plan's limits.
+- It can make mistakes. Watch it, and check important results.
+- On a work PC, ask your IT team first. If your antivirus blocks it, do not switch
+  the antivirus off: ask IT.
+
+REMOVE IT
+Close the helper, then delete the folder.
